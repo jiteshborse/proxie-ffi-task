@@ -1,0 +1,13 @@
+[package]
+name = "proxie-ffi-task"
+version = "0.1.0"
+edition = "2021"
+
+# This line tells Cargo the library name and location
+[lib]
+name = "proxie_ffi_task"
+path = "src/lib.rs"
+
+[build-dependencies]
+bindgen = "0.69"
+cc = "1.1"
